@@ -1,0 +1,252 @@
+body {
+    box-sizing: border-box;
+    background-color: rgb(0, 0, 0);
+}
+
+.navbar {
+    background-color: black !important;
+}
+
+.navbar a {
+    font-weight: 700 !important;
+    color: rgb(243, 167, 2) !important;
+    font-size: 1rem !important;
+}
+
+.navbar h2 {
+    font-size: 30px !important;
+}
+
+.navbar li a:hover {
+    font-size: 15px !important;
+    color: rgb(255, 255, 255) !important;
+}
+
+.collapse h2 {
+    font-size: 30px !important;
+}
+
+.navbar h2:hover {
+    font-size: 32px !important;
+}
+
+.navbar-toggler {
+    background-color: yellow !important;
+    border: chartreuse !important;
+    color: chartreuse !important;
+}
+
+.d-flex {
+    font-weight: 800 !important;
+    font-size: 25px !important;
+}
+
+.about-dat h1 {
+    font-size: 4rem !important;
+    font-weight: 800 !important;
+}
+
+.about-dat p {
+    font-size: 1rem !important;
+}
+
+.about-dat {
+    font-weight: 600 !important;
+    color: rgb(248, 171, 6) !important;
+}
+
+.about-button {
+    border: none !important;
+    color: rgb(255, 255, 255) !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+    background-color: rgb(248, 171, 6) !important;
+}
+
+.about-button :hover {
+    background-color: rgb(255, 255, 255) !important;
+    color: rgb(248, 171, 6) !important;
+}
+
+.slider-cont {
+    font-weight: 700 !important;
+    color: rgb(248, 171, 6) !important;
+}
+
+.slider-cont h1 {
+    font-size: 4rem !important;
+    font-weight: 800 !important;
+}
+
+.slider-cont h5 {
+    font-size: 2rem !important;
+}
+
+.slider-cont p {
+    font-size: 2rem !important;
+}
+
+.resume {
+    font-weight: 600 !important;
+    color: rgb(248, 171, 6) !important;
+}
+
+.resume h1 {
+    font-weight: 800 !important;
+    font-size: 4rem !important;
+}
+
+.resume_card {
+    font-weight: 700 !important;
+    color: rgb(248, 171, 6) !important;
+}
+
+.resume_card h3 {
+    font-weight: 800 !important;
+    color: rgb(255, 255, 255) !important;
+}
+
+.services {
+    color: rgb(248, 171, 6) !important;
+}
+
+.services h1 {
+    font-weight: 800 !important;
+    font-size: 4rem !important;
+}
+
+.services_card {
+    font-weight: 800;
+    color: rgb(248, 171, 6) !important;
+}
+
+.services_conte:hover {
+    color: rgb(255, 255, 255) !important;
+    background-color: rgb(248, 171, 6) !important;
+}
+
+.skill h1 {
+    font-size: 4rem !important;
+    color: rgb(248, 171, 6) !important;
+    font-weight: 800 !important;
+}
+
+.skill p {
+    color: rgb(248, 171, 6) !important;
+}
+
+.skill_bar h5 {
+    font-weight: 700 !important;
+    color: rgb(255, 255, 255) !important;
+}
+
+.progress-bar {
+    background-color: rgb(248, 171, 6) !important;
+}
+
+.project h1 {
+    font-size: 4rem !important;
+    color: rgb(248, 171, 6) !important;
+    font-weight: 800 !important;
+}
+
+.project p {
+    font-weight: 700 !important;
+    color: rgb(248, 171, 6) !important;
+}
+
+.card-group {
+    color: rgb(248, 171, 6) !important;
+    font-size: 700 !important;
+}
+
+.blog_pic {
+    background-image: url(images/bg_1.jpg) !important;
+}
+
+.blog_pic p a {
+    background-color: rgb(248, 171, 6) !important;
+}
+
+.contact h1 {
+    font-weight: 800 !important;
+    color: rgb(248, 171, 6) !important;
+    font-size: 4rem !important;
+}
+
+.contact {
+    font-weight: 700 !important;
+    color: rgb(248, 171, 6) !important;
+}
+
+.social_icon img {
+    border-radius: 50% !important;
+    background-color: rgb(248, 171, 6) !important;
+}
+
+.social_icon h4 {
+    font-weight: 700;
+    color: rgb(248, 171, 6) !important;
+}
+
+.contect_button {
+    background-color: rgb(248, 171, 6) !important;
+}
+
+.contact_last {
+    font-weight: 700 !important;
+    color: rgb(248, 171, 6) !important;
+}
+
+.contact_last h3 {
+    font-weight: 700;
+}
+
+.copyright h5 {
+    font-weight: 700;
+    color: rgb(248, 171, 6) !important;
+}
+
+.copyright h5 a {
+    color: white !important;
+    text-decoration: none !important;
+}
+
+.social-links .on-over {
+    display: inline-block;
+    height: 60px;
+    width: 60px;
+    margin: 0 5px;
+    overflow: hidden;
+    background-color: rgb(248, 171, 6);
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0px 10px 10px white;
+    transition: all 0.5s ease-in-out;
+}
+
+.social-links .on-over:hover {
+    width: 200px;
+}
+
+.social-links .on-over .icon {
+    display: inline-block;
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    box-sizing: border-box;
+    line-height: 60px;
+}
+
+.social-links .on-over .icon img {
+    width: 50px;
+    height: 50px;
+}
+
+.social-links .on-over span {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 60px;
+    margin-left: 10px;
+    color: black;
+}
